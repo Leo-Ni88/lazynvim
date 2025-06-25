@@ -7,6 +7,7 @@ local opt = vim.opt
 opt.tabstop = 4
 opt.softtabstop = 4
 opt.shiftwidth = 4
+opt.timeoutlen = 0
 
 -- opt.autoindent = true
 -- opt.hidden = true
@@ -21,3 +22,18 @@ opt.shiftwidth = 4
 -- opt.autoread = true
 
 vim.g.autoformat = false
+
+-- To force Nvim to use the OSC 52 provider
+opt.clipboard = "unnamedplus"
+-- vim.g.oscyank_term = "default"
+-- vim.g.clipboard = {
+--   name = "OSC 52",
+--   copy = {
+--     ["+"] = require("vim.ui.clipboard.osc52").copy("+"),
+--     ["*"] = require("vim.ui.clipboard.osc52").copy("*"),
+--   },
+--   paste = {
+--     ["+"] = require("vim.ui.clipboard.osc52").paste("+"),
+--     ["*"] = require("vim.ui.clipboard.osc52").paste("*"),
+--   },
+-- }

@@ -1,9 +1,10 @@
 return {
   "akinsho/toggleterm.nvim",
+  enabled = true,
   version = "*",
   opts = {
     size = 10,
-    open_mapping = [[<leader>tt]],
+    open_mapping = [[<C-t>]],
     insert_mappings = false,
     terminal_mappings = true,
     shading_factor = 2,

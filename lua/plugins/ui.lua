@@ -47,6 +47,7 @@ return {
   -- Background Transparent
   {
     "xiyaowong/nvim-transparent",
+    enabled = false,
     opts = {
       extra_groups = {
         -- make buffline transparent
@@ -170,6 +171,15 @@ return {
         "BufferVisibleTarget",
         "BufferVisibleWARN",
 
+        "lualine_a_norma",
+        "lualine_a_insert",
+        "lualine_a_visua",
+        "lualine_b_norma",
+        "lualine_b_insert",
+        "lualine_b_visua",
+        "lualine_c_norma",
+        "lualine_c_insert",
+        "lualine_c_visua",
         -- lspsaga group
         "SagaShadow",
         "SagaCollapse",
@@ -227,7 +237,7 @@ return {
     "akinsho/bufferline.nvim",
     lazy = true,
     enabled = true,
-    version = "v3.*",
+    version = "*",
     dependencies = "nvim-tree/nvim-web-devicons",
     opts = {
       options = {

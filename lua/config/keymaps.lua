@@ -34,16 +34,16 @@ map("n", "<S-Left>", "<cmd>vertical resize -2<cr>", { desc = "Decrease window wi
 map("n", "<S-Right>", "<cmd>vertical resize +2<cr>", { desc = "Increase window width" })
 
 -- Buffer
-map("n", "<TAB>", "<CMD>bnext<CR>", { desc = "Next buffer" })
-map("n", "<S-TAB>", "<CMD>bprevious<CR>", { desc = "Prev buffer" })
-map("n", "<leader>bd", "<CMD>bdelete<CR>", { desc = "Delete buffer" })
+-- map("n", "<TAB>", "<CMD>bnext<CR>", { desc = "Next buffer" })
+-- map("n", "<S-TAB>", "<CMD>bprevious<CR>", { desc = "Prev buffer" })
+-- map("n", "<leader>bd", "<CMD>bdelete<CR>", { desc = "Delete buffer" })
 
 -- quit
 map("n", "<leader>q", "<CMD>q<CR>", { desc = "Quit current buffer" })
 map("n", "<leader>Q", "<cmd>qa!<cr>", { desc = "Quit all files" })
 
 -- save file
-map({ "i", "v", "n", "s" }, "<C-s>", "<cmd>w<cr><esc>", { desc = "Save current file" })
+-- map({ "i", "v", "n", "s" }, "<C-s>", "<cmd>w<cr><esc>", { desc = "Save current file" })
 map("n", "<leader>w", "<cmd>w<cr><esc>", { desc = "Save current file" })
 map("n", "<leader>W", "<cmd>wa<cr><esc>", { desc = "Save all files" })
 

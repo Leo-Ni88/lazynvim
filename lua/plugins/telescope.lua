@@ -65,14 +65,14 @@ return {
         },
       },
     },
-    keys = {
-      { "<leader>/", "<cmd>Telescope live_grep<cr>", desc = "Live grep (root dir)" },
-      { "<leader><space>", "<cmd>Telescope find_files<cr>", desc = "Find Files (root dir)" },
-      { "<leader>sG", Util.telescope("live_grep"), desc = "Grep (root dir)" },
-      { "<leader>sg", Util.telescope("live_grep", { cwd = false }), desc = "Grep (cwd)" },
-      { "<leader>sW", Util.telescope("grep_string", { word_match = "-w" }), desc = "Word (root dir)" },
-      { "<leader>sw", Util.telescope("grep_string", { cwd = false, word_match = "-w" }), desc = "Word (cwd)" },
-    },
+    -- keys = {
+    --   { "<leader>/", "<cmd>Telescope live_grep<cr>", desc = "Live grep (root dir)" },
+    --   { "<leader><space>", "<cmd>Telescope find_files<cr>", desc = "Find Files (root dir)" },
+    --   { "<leader>sG", Util.pick("live_grep"), desc = "Grep (root dir)" },
+    --   { "<leader>sg", Util.pick("live_grep", { cwd = false }), desc = "Grep (cwd)" },
+    --   { "<leader>sW", Util.pick("grep_string", { word_match = "-w" }), desc = "Word (root dir)" },
+    --   { "<leader>sw", Util.telescope("grep_string", { cwd = false, word_match = "-w" }), desc = "Word (cwd)" },
+    -- },
   },
   {
     "nvim-telescope/telescope-fzf-native.nvim",
