@@ -9,6 +9,9 @@ opt.softtabstop = 4
 opt.shiftwidth = 4
 opt.timeoutlen = 0
 
+-- opt.number = true
+opt.relativenumber = false
+
 -- opt.autoindent = true
 -- opt.hidden = true
 -- opt.showcmd = true
