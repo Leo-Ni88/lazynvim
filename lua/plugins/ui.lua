@@ -383,4 +383,15 @@ return {
       },
     },
   },
+
+  -- zen mode
+  {
+    "folke/snacks.nvim",
+    opts = {
+      zen = {
+        toggles = { dim = false },
+        win = { width = 0.9 },
+      },
+    },
+  },
 }
