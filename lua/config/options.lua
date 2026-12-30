@@ -7,7 +7,7 @@ local opt = vim.opt
 opt.tabstop = 4
 opt.softtabstop = 4
 opt.shiftwidth = 4
-opt.timeoutlen = 0
+opt.timeoutlen = 300 -- 0 means wait forever for mapping prefixes (<leader>w / <leader>e never fire)
 
 -- opt.number = true
 opt.relativenumber = false

@@ -1,5 +1,3 @@
-local Util = require("lazyvim.util")
-
 return {
   {
     "nvim-telescope/telescope.nvim",
@@ -10,20 +8,22 @@ return {
         require("telescope").load_extension("fzf")
       end,
     },
-    opts = {
-      defaults = {
-        mappings = {
-          i = {
-            ["<C-j>"] = require("telescope.actions").move_selection_next,
-            ["<C-k>"] = require("telescope.actions").move_selection_previous,
-            ["<C-h>"] = require("telescope.actions").results_scrolling_left,
-            ["<C-l>"] = require("telescope.actions").results_scrolling_right,
-            ["<M-j>"] = require("telescope.actions").preview_scrolling_down,
-            ["<M-k>"] = require("telescope.actions").preview_scrolling_up,
-            ["<M-h>"] = require("telescope.actions").preview_scrolling_left,
-            ["<M-l>"] = require("telescope.actions").preview_scrolling_right,
+    opts = function()
+      local actions = require("telescope.actions")
+      return {
+        defaults = {
+          mappings = {
+            i = {
+              ["<C-j>"] = actions.move_selection_next,
+              ["<C-k>"] = actions.move_selection_previous,
+              ["<C-h>"] = actions.results_scrolling_left,
+              ["<C-l>"] = actions.results_scrolling_right,
+              ["<M-j>"] = actions.preview_scrolling_down,
+              ["<M-k>"] = actions.preview_scrolling_up,
+              ["<M-h>"] = actions.preview_scrolling_left,
+              ["<M-l>"] = actions.preview_scrolling_right,
+            },
           },
-        },
         layout_strategy = "horizontal", -- center/horizontal ..
         layout_config = {
           height = 0.90,
@@ -63,8 +63,9 @@ return {
           },
           use_regex = true,
         },
-      },
-    },
+        },
+      }
+    end,
     -- keys = {
     --   { "<leader>/", "<cmd>Telescope live_grep<cr>", desc = "Live grep (root dir)" },
     --   { "<leader><space>", "<cmd>Telescope find_files<cr>", desc = "Find Files (root dir)" },
