@@ -390,7 +390,7 @@ return {
     opts = {
       zen = {
         toggles = { dim = false },
-        win = { width = 0.9 },
+        win = { width = 0.6 },
       },
     },
   },
